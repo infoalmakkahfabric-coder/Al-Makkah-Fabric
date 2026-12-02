@@ -1,0 +1,8 @@
+{
+  "name": "Makkah Fabric — প্রিমিয়াম থ্রি-পিস ফ্যাশন",
+  "description": "বাংলাদেশের প্রিমিয়াম নারী থ্রি-পিস ফ্যাশন ই-কমার্স ও সম্পূর্ণ কাস্টমাইজেবল অ্যাডমিন প্ল্যাটফর্ম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
